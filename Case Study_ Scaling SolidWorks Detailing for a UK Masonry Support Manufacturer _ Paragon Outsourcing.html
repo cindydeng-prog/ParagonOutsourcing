@@ -29,6 +29,11 @@
 html { scroll-behavior: smooth; scroll-padding-top: 20px; }
 body { margin: 0; color: var(--ink); background: var(--white); font-family: "Segoe UI", system-ui, -apple-system, Arial, sans-serif; font-size: 16px; line-height: 1.65; }
 .wrap{max-width:1000px;margin:0 auto;padding:0 20px}
+.eyebrow { margin: 0 0 10px; font-size: .76rem; font-weight: 750; letter-spacing: .12em; text-transform: uppercase; color: var(--blue); }
+.hero { position: relative; isolation: isolate; overflow: hidden; background: var(--blue-dark); color: var(--white); padding: 56px 0 42px; }
+.hero-copy { position: relative; z-index: 1; max-width: 850px; }
+.hero .eyebrow { color: #b6dcff; display: flex; align-items: center; gap: 10px; }
+.hero .eyebrow::before { content: ""; width: 24px; height: 3px; background: var(--orange); border-radius: 2px; }  
 .note{background:var(--flag);color:var(--flagink);padding:10px 16px;font-size:14px;text-align:center}
 .flag{background:var(--flag);color:var(--flagink);padding:1px 5px;border-radius:4px;font-size:.92em;font-weight:400}
 header.hero{position:relative;overflow:hidden;background: var(--blue-dark); color: var(--white); padding: 56px 0 42px; }
@@ -105,9 +110,11 @@ blockquote footer{display:block;font-style:normal;font-weight:500;margin-top:18p
   </g>
 </svg>
 <div class="wrap">
-<div class="tag">Case Study · CAD / AEC</div>
-<h1>How a UK masonry support manufacturer scaled SolidWorks detailing with a dedicated team in the Philippines</h1>
-<p class="hero-intro">When local drafting capacity could no longer keep pace with project demand, the client partnered with Paragon to build a dedicated offshore detailing team. The result: greater production capacity, lower drafting costs and a long-term partnership focused on quality and business continuity.</p>
+  <div class="hero-copy">
+    <p class="eyebrow">Case Study · CAD / AEC</p>
+    <h1>How a UK masonry support manufacturer scaled SolidWorks detailing with a dedicated team in the Philippines</h1>
+    <p class="hero-intro">When local drafting capacity could no longer keep pace with project demand, the client partnered with Paragon to build a dedicated offshore detailing team. The result: greater production capacity, lower drafting costs and a long-term partnership focused on quality and business continuity.</p>
+  </div>
 <dl class="stats" aria-label="Key results">
 <div class="stat"><dt>7+ yrs</dt><dd>Growing strategic partnership</dd></div>
 <div class="stat"><dt>33%</dt><dd>Above production target</span></dd></div>
