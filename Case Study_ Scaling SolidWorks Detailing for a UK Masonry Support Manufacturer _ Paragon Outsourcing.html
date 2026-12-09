@@ -57,12 +57,12 @@ section + section { margin-top: 44px; }
 h2.section-heading{position:relative;font-size:32px;line-height:1.2;color:var(--blue-dark);margin:48px 0 20px;padding-bottom:30px;border-bottom:1px solid var(--line)}
 h2.section-heading::after{content:"";position:absolute;left:0;bottom:14px;width:40px;height:3px;background:var(--orange)}
 p{ margin-bottom: 14px; }
-.intro{color:var(--muted)}
+.section-intro{color:var(--muted)}
 .card{border:1px solid var(--line);border-radius:var(--radius);padding:28px;margin:18px 0;background:#fff}
 .phase-label{display:inline-block;background:var(--pill);color:var(--blue-deep);font-size:12px;font-weight:700;letter-spacing:.08em;text-transform:uppercase;padding:5px 14px;border-radius:99px}
 .card h3{font-size:21px;line-height:1.3;margin:14px 0 10px;color:var(--ink)}
-.head{display:flex;align-items:center;gap:14px;margin-bottom:14px}
-.head h3{margin:0}
+.pillar-title{display:flex;align-items:center;gap:14px;margin-bottom:14px}
+.pillar-title h3{margin:0}
 .num{flex:none;display:grid;place-items:center;width:40px;height:40px;border-radius:10px;background:var(--pill);color:var(--blue);font-weight:800;font-size:15px}
 ul.dots{list-style:none;padding:0;margin:0 0 6px}
 ul.dots li{position:relative;padding-left:20px;margin-bottom:12px}
@@ -71,10 +71,11 @@ ul.dots li::before{content:"";position:absolute;left:2px;top:.7em;width:6px;heig
 .mini div{background:var(--surface);border:1px solid var(--line);border-radius:12px;padding:14px 16px}
 .mini b{display:block;font-size:28px;color:var(--blue);line-height:1.2}
 .mini span{font-size:13px;color:var(--muted)}
-.fine{font-size:13px;color:var(--muted);margin:6px 0 0}
-.refs{background:var(--surface);border:1px solid var(--line);border-radius:12px;padding:14px 16px;margin:10px 0}
-.refs h5{margin:0 0 6px;font-size:11px;letter-spacing:.08em;text-transform:uppercase;color:var(--blue-deep)}
-.chip{display:inline-block;background:#fff;border:1px solid var(--line);border-radius:6px;padding:3px 10px;font-size:13px;margin:3px 4px 3px 0}
+.note{font-size:13px;color:var(--muted);margin:6px 0 0}
+.standards{background:var(--surface);border:1px solid var(--line);border-radius:12px;padding:14px 16px;margin:10px 0}
+.standards h5{ margin: 0 0 6px; font-size: .8rem; letter-spacing: .075em; text-transform: uppercase; color: var(--blue-deep); font-weight: 760; }
+.standard-tags { display: flex; gap: 6px; flex-wrap: wrap; }
+.standard-tags span { display: inline-block; padding: 3px 9px; font-size: .81rem; color: var(--ink); font-weight: 600; background: white; border: 1px solid var(--line); border-radius: 6px; }
 aside .box{background:var(--surface);border:1px solid var(--line);border-radius:var(--radius);padding:20px;position:sticky;top:calc(16px + env(safe-area-inset-top,0px))}
 aside h4{margin:0 0 4px;font-size:13px;letter-spacing:.08em;text-transform:uppercase;color:var(--blue)}
 aside dt{font-size:12px;color:var(--muted);text-transform:uppercase;letter-spacing:.05em;margin-top:12px}
@@ -145,7 +146,7 @@ blockquote footer{display:block;font-style:normal;font-weight:500;margin-top:18p
         <ul class="dots">
           <li><b>Capacity.</b> Drawing pack delivery was limited by how many detailers the UK team could field.</li>
           <li><b>Skills.</b> Detailers had to be fluent in SolidWorks, AutoCAD and PDM workflows, as well as knowledge of UK building codes and the company’s product rules. Local recruitment was slow and expensive.</li>
-          <li><b>Risk of going offshore.</b>Building an offshore team raised concerns around drawing quality and day-to-day coordination across time zones without compromising delivery schedules or operational control.</li>
+          <li><b>Risk of going offshore.</b> Building an offshore team raised concerns around drawing quality and day-to-day coordination across time zones without compromising delivery schedules or operational control.</li>
         </ul>
       </div>  
       <div class="card">
@@ -158,54 +159,70 @@ blockquote footer{display:block;font-style:normal;font-weight:500;margin-top:18p
         </ul>
       </div>  
     </section> 
-    
-<h2 class="section-heading">What Paragon built</h2>
-<p class="intro">A dedicated detailing team working directly in the client's systems, producing drawing packs to a structured quality process and built to keep delivering through staff changes.</p>  
+    <section id="solution" aria-labelledby="solution-heading">
+      <h2 class="section-heading">What Paragon built</h2>
+      <p class="section-intro">A dedicated SolidWorks detailing operation embedded in the client’s systems and workflows, combining specialist production capability with structured quality reviews, technical compliance knowledge and continuity planning.</p>  
 
-<div class="card">
-<div class="head"><span class="num">01</span><h3>Specialist detailing and production</h3></div>
-<ul class="dots">
-<li><b>Dedicated offshore specialists.</b> A team of detailers led by a Team Leader works as an extension of the client’s engineering operations.</li>
-<li><b>End-to-end 2D and 3D drawing packs.</b> Production in SolidWorks and AutoCAD covers welded masonry support (WMS) packs, bracket callouts, unit fabrications, brick arches and complex brick slip soffit systems, including US-bound packets.</li>
-<li><b>Production capacity and turnaround.</b> The team averages about 8 drwaing packs per working day against a target of 6, or roughly 1.3 packs per detailer per day.  Standard packs can be delivered in hours, while complex bespoke packs may take up to a week.</li>
-</ul>
-<div class="mini"><div><b>15–20</b><span>Units per detailer per day on standard WMS packs</span></div><div><b>7–10</b><span>Units per detailer per day on bespoke work</span></div></div>
-<p class="fine">Each drawing pack contains multiple units, such as brackets, bespoke components and fabrications.</p>
-</div>
+      <div class="card">
+        <div class="pillar-title"><span class="num" aria-hidden="true">01</span><h3>Specialist detailing and production</h3></div>
+        <ul class="dots">
+          <li><b>Dedicated offshore specialists.</b> A team of detailers led by a Team Leader works as an extension of the client’s engineering operations.</li>
+          <li><b>End-to-end 2D and 3D drawing packs.</b> Production in SolidWorks and AutoCAD covers welded masonry support (WMS) packs, bracket callouts, unit fabrications, brick arches and complex brick slip soffit systems, including US-bound packets.</li>
+          <li><b>Production capacity and turnaround.</b> The team averages about 8 drwaing packs per working day against a target of 6, or roughly 1.3 packs per detailer per day.  Standard packs can be delivered in hours, while complex bespoke packs may take up to a week.</li>
+        </ul>
+        <div class="mini">
+          <div><b>15–20</b><span>Units per detailer per day on standard WMS packs</span></div>
+          <div><b>7–10</b><span>Units per detailer per day on bespoke work</span></div>
+        </div>
+        <p class="note">Each drawing pack contains multiple units, such as brackets, bespoke components and fabrications.</p>
+      </div>
 
-<div class="card">
-<div class="head"><span class="num">02</span><h3>IT integration and day-to-day coordination</h3></div>
-<ul class="dots">
-<li><b>Controlled system access and document management.</b> Detailers work directly in the client’s PDM vault, which holds approved files, assembly metadata and revision history. Controlled access, structured onboarding and documented workflows help keep everyone on the current version, maintain file integrity, and reduce the risk of file mix-ups.</li>
-<li><b>Integrated file lifecycle.</b> Preview checks, revisions and changes requested by structural engineers or arising from design updates are managed within the client’s PDM workflow.</li>
-<li><b>Cross-border operational coordination.</b> The team works Monday to Friday, 2pm to 11pm Philippine time, giving roughly 6–7 hours of overlap with the UK working day (depending on daylight saving). Daily reviews of delivery dates allow the team to reallocate urgent work.</li>
-</ul>
-</div>
+      <div class="card">
+        <div class="pillar-title"><span class="num">02</span><h3>IT integration and day-to-day coordination</h3></div>
+        <ul class="dots">
+          <li><b>Controlled system access and document management.</b> Detailers work directly in the client’s PDM vault, which holds approved files, assembly metadata and revision history. Controlled access, structured onboarding and documented workflows help keep everyone on the current version, maintain file integrity, and reduce the risk of file mix-ups.</li>
+          <li><b>Integrated file lifecycle.</b> Preview checks, revisions and changes requested by structural engineers or arising from design updates are managed within the client’s PDM workflow.</li>
+          <li><b>Cross-border operational coordination.</b> The team works Monday to Friday, 2pm to 11pm Philippine time, giving roughly 6–7 hours of overlap with the UK working day (depending on daylight saving). Daily reviews of delivery dates allow the team to reallocate urgent work.</li>
+        </ul>
+      </div>
 
-<div class="card">
-<div class="head"><span class="num">03</span><h3>Quality and technical compliance across international markets</h3></div>
-<ul class="dots">
-<li><b>Multi-market technical expertise.</b> Detailers follow documented SOPs, internal QA requirements and applicable market-specific industry standards. Drawing packs incorporate relevant compliance references for UK, European and US projects, supporting clear fabrication handoffs and alignment with regional technical requirements.</li>
-</ul>
-<div class="refs"><h5>UK / Europe · applicable references</h5><span class="chip flag">CCPI</span><span>BS EN 1090</span><span>BS EN 1993</span><span>BS EN 771-2</span><span>BS EN 1990</span><span>Building Regulations Approved Document B</span></div>
-<div class="refs"><h5>US · applicable references</h5><span class="chip flag">MSJC Code (TMS 402/602)</span></div>
-<p class="fine">References are applied where relevant to the project and the client’s technical requirements. Engineering approval remains with the client’s design engineers.</p>
-<ul class="dots" style="margin-top:16px">
-<li><b>Structured quality assurance.</b> A three-step self-check compares the 3D model with the approval drawing, verifies plan and section details, and checks every unit in PDM before submission.</li>
-<li><b>Technical accuracy and fabrication readiness.</b> The QA framework covers material thicknesses, drawing lengths, shelf angle orientation and model alignment.</li>
-<li><b>Continuous quality improvement.</b> Weekly revision tracking and spot audits of each detailer help the Team Leader identify accuracy trends and areas for improvement. Audit findings feed into targeted 15-minute refresher sessions.</li>
-<li><b>Collaborative quality reviews.</b> A shared evaluation archive supports client spot checks and monthly calibration reviews, followed by external review by the client’s approval drawing team.</li>
-</ul>
-</div>
+      <div class="card">
+        <div class="pillar-title"><span class="num">03</span><h3>Quality and technical compliance across international markets</h3></div>
+        <ul class="dots">
+          <li><b>Multi-market technical expertise.</b> Detailers follow documented SOPs, internal QA requirements and applicable market-specific industry standards. Drawing packs incorporate relevant compliance references for UK, European and US projects, supporting clear fabrication handoffs and alignment with regional technical requirements.</li>
+        </ul>
+        <div class="standards" aria-label="Technical standards and compliance references">
+          <div class="standards-group">
+            <h5>UK / Europe · applicable references</h5>
+            <div class="standard-tags">
+              <span>CCPI</span><span>BS EN 1090</span><span>BS EN 1993</span><span>BS EN 771-2</span><span>BS EN 1990</span><span>Building Regulations Approved Document B</span>            
+            </div>
+          </div>
+          <div class="standards-group">
+            <h5>US · applicable references</h5>
+            <div class="standard-tags"><span>MSJC Code (TMS 402/602)</span></div>
+          </div>
+        </div>
+        <p class="note">References are applied where relevant to the project and the client’s technical requirements. Engineering approval remains with the client’s design engineers.</p>
+        <ul class="dots" style="margin-top:16px">
+          <li><b>Structured quality assurance.</b> A three-step self-check compares the 3D model with the approval drawing, verifies plan and section details, and checks every unit in PDM before submission.</li>
+          <li><b>Technical accuracy and fabrication readiness.</b> The QA framework covers material thicknesses, drawing lengths, shelf angle orientation and model alignment.</li>
+          <li><b>Continuous quality improvement.</b> Weekly revision tracking and spot audits of each detailer help the Team Leader identify accuracy trends and areas for improvement. Audit findings feed into targeted 15-minute refresher sessions.</li>
+          <li><b>Collaborative quality reviews.</b> A shared evaluation archive supports client spot checks and monthly calibration reviews, followed by external review by the client’s approval drawing team.</li>
+        </ul>
+      </div>
 
-<div class="card">
-<div class="head"><span class="num">04</span><h3>Business continuity and team resilience</h3></div>
-<ul class="dots">
-<li><b>Knowledge sharing and cross-training.</b> Detailers are trained across product lines to reduce reliance on individual specialists and allow work to be rebalanced as demand and staffing change.</li>
-<li><b>Proactive workforce planning.</b> Paragon maintains an active talent pipeline to support timely backfilling of open roles and minimize disruptions to UK delivery schedules.</li>
-<li><b>Ongoing client partnership.</b> Monthly meetings between the client and Paragon support continued alignment, process improvements and planning as the team’s responsibilities evolve.</li>
-</ul>
-</div>
+      <div class="card">
+        <div class="pillar-title"><span class="num">04</span><h3>Business continuity and team resilience</h3></div>
+        <ul class="dots">
+          <li><b>Knowledge sharing and cross-training.</b> Detailers are trained across product lines to reduce reliance on individual specialists and allow work to be rebalanced as demand and staffing change.</li>
+          <li><b>Proactive workforce planning.</b> Paragon maintains an active talent pipeline to support timely backfilling of open roles and minimize disruptions to UK delivery schedules.</li>
+          <li><b>Ongoing client partnership.</b> Monthly meetings between the client and Paragon support continued alignment, process improvements and planning as the team’s responsibilities evolve.</li>
+        </ul>
+      </div>
+    </section>
+
+    <section id="testimonial" aria-label="Client perspective">
 
 <div class="nm-band"><blockquote>“I introduced SolidWorks as a design tool into our business during 2019, however due to a skill shortage in our local area I made contact with Paragon to see how they could support. Initial conversations were positive so we made the leap and quickly recruited three people based in the Paragon office in the Philippines. Linking our businesses from an HR, financial, technical and IT perspective was simple, and Paragon’s flexibility helped us tailor everything to our needs. Still today, more than seven years after we started working together, we’ve added more SolidWorks specialists, and we continue to have monthly meetings with Paragon to maintain the close links we’ve developed and ensure we continually improve.”
 <footer>General Manager, UK masonry support manufacturer</footer></blockquote></div>
