@@ -83,10 +83,8 @@ table{border-collapse:collapse;width:100%;font-size:15px;min-width:560px}
 th,td{text-align:left;padding:12px;border-bottom:1px solid var(--line);vertical-align:top}
 th{font-size:12px;text-transform:uppercase;letter-spacing:.06em;color:var(--blue-deep);background:var(--surface)}
 td:first-child{font-weight:600}
-.nm-band{padding:12px 14px;margin:28px 0}
-blockquote{margin:0;padding:32px 36px;background:var(--nm);border-radius:20px;font-size:18px;font-style:italic;font-weight:500;line-height:1.7;box-shadow:9px 9px 20px var(--nm-d),-9px -9px 20px var(--nm-l)}
-blockquote footer{display:block;font-style:normal;font-weight:500;margin-top:18px;padding:10px 16px;border-radius:12px;font-size:18px;font-family:inherit;color:var(--muted);box-shadow:inset 4px 4px 9px var(--nm-d),inset -4px -4px 9px var(--nm-l)}
-@media(max-width:600px){.nm-band{padding:4px}blockquote{padding:22px}.card{padding:20px}}
+blockquote{ margin: 0; font-size: 1.06rem; line-height: 1.75; font-weight: 480; }
+figcaption{ padding-top: 16px; font-size: .88rem; font-weight: 700; color: var(--blue-deep); }
 .cta{background:var(--blue-dark);color:#fff;border-radius:var(--radius);padding:34px;margin:48px 0 0;text-align:center}
 .cta h2{margin:0 0 8px;font-size:26px}
 .cta a{display:inline-block;margin-top:14px;background:var(--orange);color:var(--blue-dark);padding:12px 26px;border-radius:8px;font-weight:700;text-decoration:none}
@@ -221,12 +219,17 @@ blockquote footer{display:block;font-style:normal;font-weight:500;margin-top:18p
     </section>
 
     <section id="testimonial" aria-label="Client perspective">
+      <figure class="quote">
+        <p class="eyebrow">The client's perspective</p>
+        <blockquote>“I introduced SolidWorks as a design tool into our business during 2019, however due to a skill shortage in our local area I made contact with Paragon to see how they could support. Initial conversations were positive so we made the leap and quickly recruited three people based in the Paragon office in the Philippines. Linking our businesses from an HR, financial, technical and IT perspective was simple, and Paragon’s flexibility helped us tailor everything to our needs. Still today, more than seven years after we started working together, we’ve added more SolidWorks specialists, and we continue to have monthly meetings with Paragon to maintain the close links we’ve developed and ensure we continually improve.”</blockquote>
+        <figcaption>General Manager, UK masonry support manufacturer</figcaption>
+      </figure>
+    </section>
 
-<div class="nm-band"><blockquote>“I introduced SolidWorks as a design tool into our business during 2019, however due to a skill shortage in our local area I made contact with Paragon to see how they could support. Initial conversations were positive so we made the leap and quickly recruited three people based in the Paragon office in the Philippines. Linking our businesses from an HR, financial, technical and IT perspective was simple, and Paragon’s flexibility helped us tailor everything to our needs. Still today, more than seven years after we started working together, we’ve added more SolidWorks specialists, and we continue to have monthly meetings with Paragon to maintain the close links we’ve developed and ensure we continually improve.”
-<footer>General Manager, UK masonry support manufacturer</footer></blockquote></div>
-
-<div class="cta"><h2>Have a drawing queue that outgrew your team?</h2><p>Talk to us about building a dedicated CAD and detailing team.</p><a href="#">Book a conversation</a></div>
-</article>
+    <section class="cta" aria-labelledby="cta-heading">    
+      <div class="cta"><h2>Have a drawing queue that outgrew your team?</h2><p>Talk to us about building a dedicated CAD and detailing team.</p><a href="#">Book a conversation</a></div>
+    </section>
+  </article>
 
 <aside><div class="card"><h4>At a glance</h4><dl>
 <dt>Client</dt><dd>UK structural masonry support manufacturer</dd>
