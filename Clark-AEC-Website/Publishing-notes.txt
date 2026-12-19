@@ -1,0 +1,44 @@
+PARAGON OUTSOURCING  /  AEC
+
+Why Clark, Philippines Is a Strategic Hub for AEC Outsourcing
+
+For a CMS such as WordPress
+Use the title above as the post title. Set images/clark-aec-hero.jpg as the featured image. Upload the three photos to the media library, then replace the three images/... paths in article-body.html with their media URLs. Paste the resulting HTML into the editor in HTML mode. This file omits the page title and inherits the site's styles. If the theme already displays the featured image, remove the first <figure> from the body. Keep the airport photo credit visible.
+
+For a static site
+Upload Clark-AEC-Outsourcing.html with the images folder beside it. The Markdown file uses the same image paths. The separate, single-file HTML preview outside this package has the images embedded.
+
+Suggested slug
+clark-philippines-aec-outsourcing
+
+Suggested search title
+Why Clark, Philippines Is a Hub for AEC Outsourcing | Paragon
+
+Meta description
+See why AEC firms choose Clark, Philippines, and how Paragon builds dedicated teams for CAD drafting, BIM modeling, detailing and 3D visualization.
+
+Use the hero photo for social sharing. Set the canonical URL and social image URL in the CMS once the final addresses are known.
+
+PHOTO SOURCES AND CREDITS
+
+The drafting and CAD scenes are illustrative stock photos. They are not photographs of Paragon staff or client work. The airport photograph shows Clark International Airport.
+
+images/clark-aec-hero.jpg
+An Architect Making Designs and Layouts, Tima Miroshnichenko, Pexels
+https://www.pexels.com/photo/an-architect-making-designs-and-layouts-6614757/
+Pexels license, website use. Attribution optional.
+https://www.pexels.com/license/
+
+images/clark-airport.jpg
+Departure hall of the Clark International Airport, ACTA314, Wikimedia Commons
+https://commons.wikimedia.org/wiki/File:Departure_hall_of_the_Clark_International_Airport.jpg
+Photo resized and compressed. This image is distributed under Creative Commons Attribution-ShareAlike 4.0 International. Keep the attribution, source, license link and change notice with the photo. License any further adaptations of this photo under the same or a compatible license.
+https://creativecommons.org/licenses/by-sa/4.0/
+
+images/cad-design-review.jpg
+Architect Working on a Computer, Grove Brands, Pexels
+https://www.pexels.com/photo/architect-working-on-a-computer-15764116/
+Pexels license, website use. Attribution optional.
+https://www.pexels.com/license/
+
+The alt text is included in both article formats.
